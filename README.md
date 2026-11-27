@@ -33,17 +33,3 @@ All solutions are in **C++** and are organized as one `.cpp` file per LeetCode p
 | 15 | 42 | Trapping Rain Water | `15_trapping_rain_water.cpp` |
 | 16 | 23 | Merge k Sorted Lists | `16_merge_k_sorted_lists.cpp` |
 
-## How to use
-
-1. Open this folder in VS Code.
-2. Open the `.cpp` file for the question you want to practise.
-3. Submit the solution portion to the corresponding LeetCode problem.
-
-**Note:** These are LeetCode submission-style solutions. Linked-list questions use LeetCode's provided `ListNode` definition; do not add another definition when submitting on LeetCode. Design questions contain the required class implementation.
-
-
-## Mac / Apple Clang compatibility
-
-The C++ files use individual standard headers (such as `<vector>`, `<stack>`, and `<queue>`) rather than the GCC-specific `<bits/stdc++.h>`. This makes the files suitable for compiling with Apple Clang on macOS.
-
-Linked-list solutions rely on LeetCode's provided `ListNode` definition. These solution-only files are intended for LeetCode submission; standalone local testing also requires a `main()` function and a `ListNode` definition where applicable.
